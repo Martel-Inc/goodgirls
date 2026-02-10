@@ -1,0 +1,8 @@
+{
+  "name": "Martel Model Agency",
+  "description": "High-end model agency platform with real-time monitoring, service management, and client rewards system.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
